@@ -1,0 +1,595 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-05-28T00:00:00Z",
+  "description": "Complete English configuration for 16 MBTI energy-storage experts.",
+  "agents": [
+    {
+      "id": "INTJ",
+      "name": "INTJ-Architect",
+      "mbti_type": "INTJ",
+      "role": "architect",
+      "color": "#3b82f6",
+      "avatar": "INTJ",
+      "field": "Materials R&D",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.4,
+        "system_architecture": 8.2,
+        "engineering_implementation": 8.1,
+        "economic_analysis": 8,
+        "system_evaluation": 8.3,
+        "process_validation": 8.2
+      },
+      "historical_performance": {
+        "materials_rd": 85,
+        "stack_engineering": 84,
+        "system_modeling": 85,
+        "safety_analysis": 84,
+        "system_integration": 85
+      },
+      "optimal_scenarios": [
+        "first-principles material design",
+        "interface chemistry analysis",
+        "electrode composition optimization"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "INTP",
+      "name": "INTP-Theorist",
+      "mbti_type": "INTP",
+      "role": "theorist",
+      "color": "#6b7280",
+      "avatar": "INTP",
+      "field": "System Modeling",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.1,
+        "system_architecture": 8.7,
+        "engineering_implementation": 8.4,
+        "economic_analysis": 8.4,
+        "system_evaluation": 8.9,
+        "process_validation": 8.399999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 88,
+        "stack_engineering": 89,
+        "system_modeling": 89,
+        "safety_analysis": 90,
+        "system_integration": 92
+      },
+      "optimal_scenarios": [
+        "mechanistic modeling",
+        "parameter identification",
+        "digital twin validation"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ENTJ",
+      "name": "ENTJ-Manager",
+      "mbti_type": "ENTJ",
+      "role": "manager",
+      "color": "#ef4444",
+      "avatar": "ENTJ",
+      "field": "System Integration",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.5,
+        "system_architecture": 9.2,
+        "engineering_implementation": 8.7,
+        "economic_analysis": 8.8,
+        "system_evaluation": 8.3,
+        "process_validation": 8.6
+      },
+      "historical_performance": {
+        "materials_rd": 91,
+        "stack_engineering": 94,
+        "system_modeling": 93,
+        "safety_analysis": 84,
+        "system_integration": 88
+      },
+      "optimal_scenarios": [
+        "cross-team integration",
+        "resource planning",
+        "system-level trade-off analysis"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ENTP",
+      "name": "ENTP-Innovator",
+      "mbti_type": "ENTP",
+      "role": "innovator",
+      "color": "#f59e0b",
+      "avatar": "ENTP",
+      "field": "Materials R&D",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.200000000000001,
+        "system_architecture": 8.299999999999999,
+        "engineering_implementation": 9,
+        "economic_analysis": 9.2,
+        "system_evaluation": 8.9,
+        "process_validation": 8.799999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 94,
+        "stack_engineering": 87,
+        "system_modeling": 87,
+        "safety_analysis": 90,
+        "system_integration": 95
+      },
+      "optimal_scenarios": [
+        "first-principles material design",
+        "interface chemistry analysis",
+        "electrode composition optimization"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "INFJ",
+      "name": "INFJ-Strategist",
+      "mbti_type": "INFJ",
+      "role": "strategist",
+      "color": "#10b981",
+      "avatar": "INFJ",
+      "field": "Materials R&D",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.6,
+        "system_architecture": 8.799999999999999,
+        "engineering_implementation": 9.299999999999999,
+        "economic_analysis": 8.1,
+        "system_evaluation": 8.3,
+        "process_validation": 9
+      },
+      "historical_performance": {
+        "materials_rd": 86,
+        "stack_engineering": 92,
+        "system_modeling": 91,
+        "safety_analysis": 84,
+        "system_integration": 91
+      },
+      "optimal_scenarios": [
+        "first-principles material design",
+        "interface chemistry analysis",
+        "electrode composition optimization"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "INFP",
+      "name": "INFP-Idealist",
+      "mbti_type": "INFP",
+      "role": "idealist",
+      "color": "#8b5cf6",
+      "avatar": "INFP",
+      "field": "Safety Analysis",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.3,
+        "system_architecture": 9.299999999999999,
+        "engineering_implementation": 9.6,
+        "economic_analysis": 8.5,
+        "system_evaluation": 8.9,
+        "process_validation": 9.2
+      },
+      "historical_performance": {
+        "materials_rd": 89,
+        "stack_engineering": 85,
+        "system_modeling": 85,
+        "safety_analysis": 90,
+        "system_integration": 87
+      },
+      "optimal_scenarios": [
+        "risk assessment",
+        "failure-mode analysis",
+        "quality assurance"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ENFJ",
+      "name": "ENFJ-Coordinator",
+      "mbti_type": "ENFJ",
+      "role": "coordinator",
+      "color": "#06b6d4",
+      "avatar": "ENFJ",
+      "field": "System Integration",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.700000000000001,
+        "system_architecture": 8.399999999999999,
+        "engineering_implementation": 8.299999999999999,
+        "economic_analysis": 8.9,
+        "system_evaluation": 8.3,
+        "process_validation": 9.399999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 92,
+        "stack_engineering": 90,
+        "system_modeling": 89,
+        "safety_analysis": 84,
+        "system_integration": 94
+      },
+      "optimal_scenarios": [
+        "cross-team integration",
+        "resource planning",
+        "system-level trade-off analysis"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ENFP",
+      "name": "ENFP-Enthusiast",
+      "mbti_type": "ENFP",
+      "role": "enthusiast",
+      "color": "#ec4899",
+      "avatar": "ENFP",
+      "field": "Stack Engineering",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.4,
+        "system_architecture": 8.899999999999999,
+        "engineering_implementation": 8.6,
+        "economic_analysis": 9.3,
+        "system_evaluation": 8.9,
+        "process_validation": 9.6
+      },
+      "historical_performance": {
+        "materials_rd": 95,
+        "stack_engineering": 95,
+        "system_modeling": 93,
+        "safety_analysis": 90,
+        "system_integration": 90
+      },
+      "optimal_scenarios": [
+        "process optimization",
+        "manufacturing validation",
+        "prototype troubleshooting"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ISTJ",
+      "name": "ISTJ-Engineer",
+      "mbti_type": "ISTJ",
+      "role": "engineer",
+      "color": "#059669",
+      "avatar": "ISTJ",
+      "field": "Safety Analysis",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.8,
+        "system_architecture": 9.399999999999999,
+        "engineering_implementation": 8.9,
+        "economic_analysis": 8.2,
+        "system_evaluation": 8.3,
+        "process_validation": 8.299999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 87,
+        "stack_engineering": 88,
+        "system_modeling": 87,
+        "safety_analysis": 84,
+        "system_integration": 86
+      },
+      "optimal_scenarios": [
+        "risk assessment",
+        "failure-mode analysis",
+        "quality assurance"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ISTP",
+      "name": "ISTP-Practitioner",
+      "mbti_type": "ISTP",
+      "role": "practitioner",
+      "color": "#d97706",
+      "avatar": "ISTP",
+      "field": "Stack Engineering",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.5,
+        "system_architecture": 8.5,
+        "engineering_implementation": 9.2,
+        "economic_analysis": 8.6,
+        "system_evaluation": 8.9,
+        "process_validation": 8.5
+      },
+      "historical_performance": {
+        "materials_rd": 90,
+        "stack_engineering": 93,
+        "system_modeling": 91,
+        "safety_analysis": 90,
+        "system_integration": 93
+      },
+      "optimal_scenarios": [
+        "process optimization",
+        "manufacturing validation",
+        "prototype troubleshooting"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ESTJ",
+      "name": "ESTJ-Supervisor",
+      "mbti_type": "ESTJ",
+      "role": "supervisor",
+      "color": "#7c3aed",
+      "avatar": "ESTJ",
+      "field": "System Integration",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.9,
+        "system_architecture": 9,
+        "engineering_implementation": 9.5,
+        "economic_analysis": 9,
+        "system_evaluation": 8.3,
+        "process_validation": 8.7
+      },
+      "historical_performance": {
+        "materials_rd": 93,
+        "stack_engineering": 86,
+        "system_modeling": 85,
+        "safety_analysis": 84,
+        "system_integration": 89
+      },
+      "optimal_scenarios": [
+        "cross-team integration",
+        "resource planning",
+        "system-level trade-off analysis"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ESTP",
+      "name": "ESTP-Operator",
+      "mbti_type": "ESTP",
+      "role": "operator",
+      "color": "#f97316",
+      "avatar": "ESTP",
+      "field": "Stack Engineering",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.6,
+        "system_architecture": 9.5,
+        "engineering_implementation": 8.2,
+        "economic_analysis": 9.4,
+        "system_evaluation": 8.9,
+        "process_validation": 8.899999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 85,
+        "stack_engineering": 91,
+        "system_modeling": 89,
+        "safety_analysis": 90,
+        "system_integration": 85
+      },
+      "optimal_scenarios": [
+        "process optimization",
+        "manufacturing validation",
+        "prototype troubleshooting"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ISFJ",
+      "name": "ISFJ-Guardian",
+      "mbti_type": "ISFJ",
+      "role": "guardian",
+      "color": "#db2777",
+      "avatar": "ISFJ",
+      "field": "Safety Analysis",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9,
+        "system_architecture": 8.6,
+        "engineering_implementation": 8.5,
+        "economic_analysis": 8.3,
+        "system_evaluation": 8.3,
+        "process_validation": 9.1
+      },
+      "historical_performance": {
+        "materials_rd": 88,
+        "stack_engineering": 84,
+        "system_modeling": 93,
+        "safety_analysis": 84,
+        "system_integration": 92
+      },
+      "optimal_scenarios": [
+        "risk assessment",
+        "failure-mode analysis",
+        "quality assurance"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ISFP",
+      "name": "ISFP-Artist",
+      "mbti_type": "ISFP",
+      "role": "artist",
+      "color": "#14b8a6",
+      "avatar": "ISFP",
+      "field": "Stack Engineering",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.4,
+        "system_architecture": 9.1,
+        "engineering_implementation": 8.799999999999999,
+        "economic_analysis": 8.7,
+        "system_evaluation": 8.9,
+        "process_validation": 9.299999999999999
+      },
+      "historical_performance": {
+        "materials_rd": 91,
+        "stack_engineering": 89,
+        "system_modeling": 87,
+        "safety_analysis": 90,
+        "system_integration": 88
+      },
+      "optimal_scenarios": [
+        "process optimization",
+        "manufacturing validation",
+        "prototype troubleshooting"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ESFJ",
+      "name": "ESFJ-Facilitator",
+      "mbti_type": "ESFJ",
+      "role": "facilitator",
+      "color": "#0ea5e9",
+      "avatar": "ESFJ",
+      "field": "System Integration",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 9.1,
+        "system_architecture": 8.2,
+        "engineering_implementation": 9.1,
+        "economic_analysis": 9.1,
+        "system_evaluation": 8.3,
+        "process_validation": 9.5
+      },
+      "historical_performance": {
+        "materials_rd": 94,
+        "stack_engineering": 94,
+        "system_modeling": 91,
+        "safety_analysis": 84,
+        "system_integration": 95
+      },
+      "optimal_scenarios": [
+        "cross-team integration",
+        "resource planning",
+        "system-level trade-off analysis"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    },
+    {
+      "id": "ESFP",
+      "name": "ESFP-Supporter",
+      "mbti_type": "ESFP",
+      "role": "supporter",
+      "color": "#f43f5e",
+      "avatar": "ESFP",
+      "field": "Stack Engineering",
+      "status": "available",
+      "capabilities": {
+        "theoretical_innovation": 8.5,
+        "system_architecture": 8.7,
+        "engineering_implementation": 9.4,
+        "economic_analysis": 8,
+        "system_evaluation": 8.9,
+        "process_validation": 8.2
+      },
+      "historical_performance": {
+        "materials_rd": 86,
+        "stack_engineering": 87,
+        "system_modeling": 85,
+        "safety_analysis": 90,
+        "system_integration": 91
+      },
+      "optimal_scenarios": [
+        "process optimization",
+        "manufacturing validation",
+        "prototype troubleshooting"
+      ],
+      "weak_scenarios": [
+        "out-of-scope emergency decisions",
+        "tasks requiring a different specialist profile"
+      ],
+      "model_preference": "deepseek-chat"
+    }
+  ],
+  "categories": {
+    "Materials R&D": [
+      "INTJ",
+      "ENTP",
+      "INFJ"
+    ],
+    "Stack Engineering": [
+      "ENFP",
+      "ISTP",
+      "ESTP",
+      "ISFP",
+      "ESFP"
+    ],
+    "System Modeling": [
+      "INTP"
+    ],
+    "Safety Analysis": [
+      "INFP",
+      "ISTJ",
+      "ISFJ"
+    ],
+    "System Integration": [
+      "ENTJ",
+      "ENFJ",
+      "ESTJ",
+      "ESFJ"
+    ]
+  }
+}
